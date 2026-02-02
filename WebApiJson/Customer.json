@@ -1,0 +1,30 @@
+[
+  {
+    "Custid": 101,
+    "Name": "Scott",
+    "Balance": 25000,
+    "City": "Hyderabad",
+    "Status": true
+  },
+  {
+    "Custid": 102,
+    "Name": "Smith",
+    "Balance": 35000,
+    "City": "Kolkata",
+    "Status": true
+  },
+  {
+    "Custid": 103,
+    "Name": "Suntha",
+    "Balance": 45000,
+    "City": "Bangalore",
+    "Status": true
+  },
+  {
+    "Custid": 104,
+    "Name": "ammulu",
+    "Balance": 50000,
+    "City": "ongole",
+    "Status": true
+  }
+]
